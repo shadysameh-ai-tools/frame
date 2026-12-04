@@ -1,1 +1,6 @@
-{"code":25,"name":"0.9.5","url":"https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk","notes":"Component label shows the object name; Insert instance from the component menu and tab"}
+{
+  "code": 26,
+  "name": "0.9.6",
+  "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
+  "notes": "Instances are purple, follow the component, and can be detached"
+}
