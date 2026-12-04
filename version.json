@@ -1,6 +1,6 @@
 {
-  "code": 32,
-  "name": "0.9.12",
+  "code": 33,
+  "name": "0.9.13",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Dashed variant set border, Properties section with a Property 1 dropdown"
+  "notes": "Inline Property dropdowns, rename property and variant, name the property and variant when adding, object menu scrolls to the end"
 }
