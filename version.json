@@ -1,6 +1,6 @@
 {
-  "code": 35,
-  "name": "0.9.15",
+  "code": 36,
+  "name": "0.9.16",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Several variant properties per component. A new property name now creates a new property. Deleting a variant removes it from the dropdowns"
+  "notes": "Change a property's layer, reset overrides on instances, delete a whole variant property"
 }
