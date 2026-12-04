@@ -1,6 +1,6 @@
 {
-  "code": 29,
-  "name": "0.9.9",
+  "code": 30,
+  "name": "0.9.10",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Text fills its container, drag pans unless the object is selected, Add variant"
+  "notes": "Check for updates verifies the version file against the latest release"
 }
