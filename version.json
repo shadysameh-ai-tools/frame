@@ -1,6 +1,6 @@
 {
-  "code": 37,
-  "name": "0.9.17",
+  "code": 38,
+  "name": "0.9.18",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Variant set label follows the component name. The set border no longer crosses labels"
+  "notes": "Components lists (Assets, Insert instance, Swap) only show the open project's components"
 }
