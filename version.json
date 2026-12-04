@@ -1,6 +1,6 @@
 {
-  "code": 31,
-  "name": "0.9.11",
+  "code": 32,
+  "name": "0.9.12",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Variant set border, State row with +, double tap selects the child"
+  "notes": "Dashed variant set border, Properties section with a Property 1 dropdown"
 }
