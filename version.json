@@ -1,6 +1,6 @@
 {
-  "code": 36,
-  "name": "0.9.16",
+  "code": 37,
+  "name": "0.9.17",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Change a property's layer, reset overrides on instances, delete a whole variant property"
+  "notes": "Variant set label follows the component name. The set border no longer crosses labels"
 }
