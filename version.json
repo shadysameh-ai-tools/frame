@@ -1,6 +1,6 @@
 {
-  "code": 33,
-  "name": "0.9.13",
+  "code": 34,
+  "name": "0.9.14",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Inline Property dropdowns, rename property and variant, name the property and variant when adding, object menu scrolls to the end"
+  "notes": "More than one property: variant, switch, text and swap. Floating dropdowns. Detach button. Panel no longer hides under the tab bar"
 }
