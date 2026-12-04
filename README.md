@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.12 | Variant set in a dashed purple border; Properties section on components and instances with a Property 1 dropdown to pick the variant |
 | 0.9.11 | Variant set drawn inside one purple border; Component tab has a State row (Default, variants, +) instead of Add variant; double tap on a frame or group selects the child under the finger |
 | 0.9.10 | Check for updates asks for a fresh version file and cross-checks it with the latest release; a stale file now gives a "could not confirm" message instead of "latest version" |
 | 0.9.9 | Add variant in the Component tab: a new variant master sits under the set, instances switch variant from their Component tab; text set to Fill container now reaches the edge; dragging an unselected object pans the canvas instead of moving it; Select component is now Go to main component |
