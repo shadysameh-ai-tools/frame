@@ -1,13 +1,21 @@
 # Frame
 
 
+
+
 A touch-first design tool for phones. Frames, shapes, text, images, layers, pan and zoom, and PNG export, all on one canvas you drive with your finger.
+
+
 
 
 This repository hosts the app's release builds and the small version file the app checks for updates. The app source is not published here.
 
 
+
+
 ## Install
+
+
 
 
 1. Open **[Releases](https://github.com/shadysameh-ai-tools/frame/releases/latest)** and download `Frame.apk`.
@@ -15,13 +23,21 @@ This repository hosts the app's release builds and the small version file the ap
 3. Requires Android 10 (API 29) or newer.
 
 
+
+
 ## Updates
+
+
 
 
 Frame checks [`version.json`](https://github.com/shadysameh-ai-tools/frame/blob/main/version.json) when it opens. When a newer build is published, an update card appears on the home screen: it downloads the APK from the latest release and opens the system installer. Nothing else is sent anywhere.
 
 
+
+
 ## What is in here
+
+
 
 
 | Path | Purpose |
@@ -30,11 +46,16 @@ Frame checks [`version.json`](https://github.com/shadysameh-ai-tools/frame/blob/
 | Releases | Signed APKs, one per version |
 
 
+
+
 ## Version history
+
+
 
 
 | Version | What changed |
 | --- | --- |
+| 0.9.2 | Component badge above the object panel; components are purple on the canvas |
 | 0.9.1 | Create component: the selected object lands in Assets > Components with its name and thumbnail, and its menu shows a Component badge |
 | 0.9 | Create component in the object menu; update card in English |
 | 0.8 | In-app update card: download and install a new build without leaving the app |
@@ -42,9 +63,11 @@ Frame checks [`version.json`](https://github.com/shadysameh-ai-tools/frame/blob/
 | 0.7 | Home layout and canvas fixes |
 
 
+
+
 ## Notes
 
 
-- Every build is signed with the same key, so an update installs over the previous version and keeps your projects.
-- Projects live on the device. The app works offline and only goes online to check for updates.
 
+
+- Every build is signed with the same key, so an update installs over the previous version and keeps your projects.
