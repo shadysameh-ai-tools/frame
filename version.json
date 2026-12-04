@@ -1,6 +1,6 @@
 {
-  "code": 34,
-  "name": "0.9.14",
+  "code": 35,
+  "name": "0.9.15",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "More than one property: variant, switch, text and swap. Floating dropdowns. Detach button. Panel no longer hides under the tab bar"
+  "notes": "Several variant properties per component. A new property name now creates a new property. Deleting a variant removes it from the dropdowns"
 }
