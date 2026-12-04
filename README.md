@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.18 | Components lists show only the open project's components |
 | 0.9.17 | Variant set label follows the component name; set border no longer crosses labels |
 | 0.9.16 | Change a property's layer, Reset overrides on instances, delete a whole variant property |
 | 0.9.15 | Several variant properties per component (a new property name makes a new property); deleting a variant removes it from every dropdown |
