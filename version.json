@@ -1,6 +1,6 @@
 {
-  "code": 30,
-  "name": "0.9.10",
+  "code": 31,
+  "name": "0.9.11",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Check for updates verifies the version file against the latest release"
+  "notes": "Variant set border, State row with +, double tap selects the child"
 }
