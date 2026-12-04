@@ -1,6 +1,6 @@
 {
-  "code": 38,
-  "name": "0.9.18",
+  "code": 39,
+  "name": "0.9.19",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Components lists (Assets, Insert instance, Swap) only show the open project's components"
+  "notes": "The set border hugs the variants at every zoom. Variant labels hide when they do not fit"
 }
