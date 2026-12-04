@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.14 | Several properties per component (variant, switch, text, swap); floating dropdowns; Detach button; panel no longer hidden by the tab bar |
 | 0.9.13 | Inline Property dropdown, rename property and variant, name them when adding, object menu scrolls to the end |
 | 0.9.12 | Variant set in a dashed purple border; Properties section on components and instances with a Property 1 dropdown to pick the variant |
 | 0.9.11 | Variant set drawn inside one purple border; Component tab has a State row (Default, variants, +) instead of Add variant; double tap on a frame or group selects the child under the finger |
