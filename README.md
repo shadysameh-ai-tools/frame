@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.10 | Check for updates asks for a fresh version file and cross-checks it with the latest release; a stale file now gives a "could not confirm" message instead of "latest version" |
 | 0.9.9 | Add variant in the Component tab: a new variant master sits under the set, instances switch variant from their Component tab; text set to Fill container now reaches the edge; dragging an unselected object pans the canvas instead of moving it; Select component is now Go to main component |
 | 0.9.8 | Component tab on instances: which component it belongs to plus Select component; Insert instance stays on components |
 | 0.9.7 | Instance badge in the object panel reads INSTANCE plus the component's name; components keep COMPONENT |
