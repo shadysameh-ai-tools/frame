@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.6 | Linked instances: purple on the canvas and in Layers, follow the component, Detach instance in the object and layer menus |
 | 0.9.5 | Canvas label shows the component's own name; Insert instance in the component menu and the Component tab |
 | 0.9.4 | Component tab in the object panel (Update / Remove component); components no longer listed in Uploads |
 | 0.9.3 | Component badge is a purple row inside the object panel; creating a component stays on the canvas; Check for updates in Settings |
