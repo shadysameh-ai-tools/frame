@@ -1,6 +1,6 @@
 # Frame
 
-A touch-first design tool for phones. Frames, shapes, text, images, layers, pan and zoom, and PNG export, all on one canvas you drive with your finger.
+A touch-first design tool for phones. Frames, shapes, text, images, layers, components and variants, variables and named styles, sections, pan and zoom, export to PNG, SVG and PDF, and version history, all on one canvas you drive with your finger.
 
 This repository hosts the app's release builds and the small version file the app checks for updates. The app source is not published here.
 
@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.20 | Export PNG, SVG and PDF of a selection or the whole page, and copy as image; version history with restore; named color and text styles; component libraries shared across projects; sections; quick actions command search; the component set border keeps the same thickness at every zoom |
 | 0.9.19 | Set border hugs the variants at every zoom; variant labels hide when they do not fit |
 | 0.9.18 | Components lists show only the open project's components |
 | 0.9.17 | Variant set label follows the component name; set border no longer crosses labels |
