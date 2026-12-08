@@ -6,7 +6,7 @@ This repository hosts the app's release builds and the small version file the ap
 
 ## Install
 
-1. Open **[Releases](https://github.com/shadysameh-ai-tools/frame/releases/latest)** and download `Frame.apk`.
+1. Open **[Releases](https://github.com/shadysameh-ai-tools/frame/releases/latest)** and download the APK attached to the newest release.
 2. Open the file on your phone. Android asks once to allow installing from this source.
 3. Requires Android 10 (API 29) or newer.
 
