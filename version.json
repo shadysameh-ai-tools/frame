@@ -1,6 +1,6 @@
 {
-  "code": 39,
-  "name": "0.9.19",
-  "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The set border hugs the variants at every zoom. Variant labels hide when they do not fit"
+  "code": 40,
+  "name": "0.9.20",
+  "url": "https://github.com/shadysameh-ai-tools/frame/releases/download/v0.9.20/1-Frame.apk",
+  "notes": "Export PNG, SVG and PDF, version history, named color and text styles, shared component libraries, sections, quick actions; the component set border stays the same at every zoom"
 }
