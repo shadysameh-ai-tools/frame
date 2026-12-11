@@ -1,6 +1,6 @@
 {
-  "code": 50,
-  "name": "0.9.30",
+  "code": 51,
+  "name": "0.9.31",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Find in the layers panel, Collapse all, Minimize UI, labels under the rail buttons, selecting several layers from the list, and one File sheet for rename, versions and export"
+  "notes": "Frame names no longer park on the screen edge after panning away, rail labels start off, and the File sheet is now File preferences"
 }
