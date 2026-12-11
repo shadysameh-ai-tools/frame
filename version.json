@@ -1,6 +1,6 @@
 {
-  "code": 49,
-  "name": "0.9.29",
+  "code": 50,
+  "name": "0.9.30",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The frame sizes moved into the frames list, one row per size with its dimensions, and the Frame menu is Frame, Section and Slice only"
+  "notes": "Find in the layers panel, Collapse all, Minimize UI, labels under the rail buttons, selecting several layers from the list, and one File sheet for rename, versions and export"
 }
