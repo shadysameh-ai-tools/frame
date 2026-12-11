@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.28 | The Frame menu opens from a small chevron beside the Frame button instead of a badge on it; the device sizes are listed straight in that menu in the same name-and-size rows, with no DEVICE SIZES heading; Section left the Insert menu; Section and Slice are armed by the tap and sized by the drag, and a tap on the canvas leaves nothing behind |
 | 0.9.27 | Tapping Frame in the dock draws a frame again in one tap, and a chevron on the button opens the menu with Frame, Section and Slice |
 | 0.9.26 | Quick actions now lists every command the app has, 66 of them, grouped under Create, Select, Arrange, Text, File, View and Components, so multiple selection, the aligns, bring and send, Fill, Bold and the rest are all findable; the Frame button in the dock opens a menu holding Frame, Section and Slice, and Slice left the Shapes sheet |
 | 0.9.25 | Slice tool that exports its own region; text tap for auto width and drag for a fixed box; Quick actions searches components and library assets; comments with pinned threads and resolve; View > Canvas background entry |
