@@ -1,6 +1,6 @@
 {
-  "code": 45,
-  "name": "0.9.25",
+  "code": 46,
+  "name": "0.9.26",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Slice tool with region export, text tap vs drag, components in quick actions, canvas comments with threads and resolve, and the View > Canvas background entry"
+  "notes": "Quick actions lists every command in the app, grouped, and Frame, Section and Slice share one menu on the Frame button"
 }
