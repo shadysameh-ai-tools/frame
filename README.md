@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.31 | A frame name no longer parks on the edge of the screen: a label is dropped once its frame scrolls off the canvas instead of being pinned to the left edge; rail labels start off by default (View > Rail labels turns them on); the File sheet is now called File preferences in the top menu, quick actions and the sheet header |
 | 0.9.30 | Find in the layers panel filters layers by name and type with a result count; Collapse all in the same header; Minimize UI hides the top bar, dock and rail and leaves one restore button, remembered per project; labels under the rail buttons with a View toggle; Select in the layers header adds and removes layers without the dock Multi mode; one File sheet with rename, version history and export |
 | 0.9.29 | The frame sizes left the Frame menu, which is now Frame, Section and Slice only; the frames list that opens on a long press on Frame lists every size as one row with its dimensions on the right, grouped by Phone, Tablet, Desktop, Watch, Presentation, Social and Paper, with iPad 768x1024, Laptop 1440x900 and Watch 184x224 added |
 | 0.9.28 | The Frame menu opens from a small chevron beside the Frame button instead of a badge on it; the device sizes are listed straight in that menu in the same name-and-size rows, with no DEVICE SIZES heading; Section left the Insert menu; Section and Slice are armed by the tap and sized by the drag, and a tap on the canvas leaves nothing behind |
