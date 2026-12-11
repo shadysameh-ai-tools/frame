@@ -1,6 +1,6 @@
 {
-  "code": 51,
-  "name": "0.9.31",
+  "code": 52,
+  "name": "0.9.32",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Frame names no longer park on the screen edge after panning away, rail labels start off, and the File sheet is now File preferences"
+  "notes": "Text alignment in export and thumbnails, per-corner radii, blend modes, selection colours, masks, and distribute/tidy up plus shared fill, opacity and size for a multi-selection"
 }
