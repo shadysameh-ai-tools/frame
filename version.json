@@ -1,6 +1,6 @@
 {
-  "code": 46,
-  "name": "0.9.26",
+  "code": 47,
+  "name": "0.9.27",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Quick actions lists every command in the app, grouped, and Frame, Section and Slice share one menu on the Frame button"
+  "notes": "Tapping Frame draws a frame again in one tap; a chevron on the Frame button opens the menu with Frame, Section and Slice"
 }
