@@ -1,6 +1,6 @@
 {
-  "code": 48,
-  "name": "0.9.28",
+  "code": 49,
+  "name": "0.9.29",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Frame menu chevron sits beside the Frame button, the frame sizes are listed in the menu without a heading, and Section and Slice are drawn by dragging"
+  "notes": "The frame sizes moved into the frames list, one row per size with its dimensions, and the Frame menu is Frame, Section and Slice only"
 }
