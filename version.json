@@ -1,6 +1,6 @@
 {
-  "code": 41,
-  "name": "0.9.21",
+  "code": 42,
+  "name": "0.9.22",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Layer labels no longer overlap at low zoom; component set border fixed on screen at every zoom; Quick actions has its own button and a way out; Versions moved into File; styles removed and Variables Font renamed to Text; Assets lists Components before Uploads with small thumbnails"
+  "notes": "Component set frame keeps a fixed padding in canvas units so it no longer grows and shrinks with zoom; dashed border snapped to whole device pixels; crowded layer labels drop instead of piling up"
 }
