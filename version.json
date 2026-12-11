@@ -1,6 +1,6 @@
 {
-  "code": 43,
-  "name": "0.9.23",
+  "code": 44,
+  "name": "0.9.24",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Canvas background per page: colour with opacity and a hide toggle from the Page bar or the View menu, saved with the file, inherited by new pages"
+  "notes": "Removes the canvas background feature from 0.9.23; back to the 0.9.22 behaviour with the component set padding and snapped dashed border"
 }
