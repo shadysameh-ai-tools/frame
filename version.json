@@ -1,6 +1,6 @@
 {
-  "code": 47,
-  "name": "0.9.27",
+  "code": 48,
+  "name": "0.9.28",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Tapping Frame draws a frame again in one tap; a chevron on the Frame button opens the menu with Frame, Section and Slice"
+  "notes": "Frame menu chevron sits beside the Frame button, the frame sizes are listed in the menu without a heading, and Section and Slice are drawn by dragging"
 }
