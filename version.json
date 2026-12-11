@@ -1,6 +1,6 @@
 {
-  "code": 42,
-  "name": "0.9.22",
+  "code": 43,
+  "name": "0.9.23",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Component set frame keeps a fixed padding in canvas units so it no longer grows and shrinks with zoom; dashed border snapped to whole device pixels; crowded layer labels drop instead of piling up"
+  "notes": "Canvas background per page: colour with opacity and a hide toggle from the Page bar or the View menu, saved with the file, inherited by new pages"
 }
