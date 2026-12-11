@@ -28,6 +28,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 | Version | What changed |
 | --- | --- |
 | 0.9.21 | Layer labels no longer overlap at low zoom; the component set border is fixed on screen at every zoom with a dash period that follows the box size; Quick actions gets its own top-bar button and closes with X, Escape or a tap outside; Versions moved into the File menu; styles removed and the Variables "Font" entry renamed to Text; Assets lists Components before Uploads and uses small thumbnails |
+| 0.9.22 | The component set frame keeps a fixed padding in canvas units, so it no longer grows and shrinks with zoom; its dashed border is snapped to whole device pixels so the thickness is identical at every zoom; crowded layer labels are dropped instead of piling up |
 | 0.9.20 | Export PNG, SVG and PDF of a selection or the whole page, and copy as image; version history with restore; named color and text styles; component libraries shared across projects; sections; quick actions command search; the component set border keeps the same thickness at every zoom |
 | 0.9.19 | Set border hugs the variants at every zoom; variant labels hide when they do not fit |
 | 0.9.18 | Components lists show only the open project's components |
