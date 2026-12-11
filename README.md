@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.25 | Slice tool that exports its own region; text tap for auto width and drag for a fixed box; Quick actions searches components and library assets; comments with pinned threads and resolve; View > Canvas background entry |
 | 0.9.24 | Removes the 0.9.23 canvas background feature at his request; canvas background is back to the theme colour, files saved with 0.9.23 still open |
 | 0.9.23 | Canvas background per page: pick a colour with Frame's own picker or a typed hex, set its opacity, hide it to fall back to the theme, saved with the file and inherited by new pages |
 | 0.9.22 | The component set frame keeps a fixed padding in canvas units, so it no longer grows and shrinks with zoom; its dashed border is snapped to whole device pixels so the thickness is identical at every zoom; crowded layer labels are dropped instead of piling up |
