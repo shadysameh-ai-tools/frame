@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.26 | Quick actions now lists every command the app has, 66 of them, grouped under Create, Select, Arrange, Text, File, View and Components, so multiple selection, the aligns, bring and send, Fill, Bold and the rest are all findable; the Frame button in the dock opens a menu holding Frame, Section and Slice, and Slice left the Shapes sheet |
 | 0.9.25 | Slice tool that exports its own region; text tap for auto width and drag for a fixed box; Quick actions searches components and library assets; comments with pinned threads and resolve; View > Canvas background entry |
 | 0.9.24 | Removes the 0.9.23 canvas background feature at his request; canvas background is back to the theme colour, files saved with 0.9.23 still open |
 | 0.9.23 | Canvas background per page: pick a colour with Frame's own picker or a typed hex, set its opacity, hide it to fall back to the theme, saved with the file and inherited by new pages |
