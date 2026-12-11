@@ -1,6 +1,6 @@
 {
-  "code": 44,
-  "name": "0.9.24",
+  "code": 45,
+  "name": "0.9.25",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Removes the canvas background feature from 0.9.23; back to the 0.9.22 behaviour with the component set padding and snapped dashed border"
+  "notes": "Slice tool with region export, text tap vs drag, components in quick actions, canvas comments with threads and resolve, and the View > Canvas background entry"
 }
