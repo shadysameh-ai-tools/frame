@@ -1,6 +1,6 @@
 {
-  "code": 54,
-  "name": "0.9.34",
+  "code": 55,
+  "name": "0.9.35",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The eyedropper is the app's own now: it collapses the panel and takes the colour from one tap on the canvas, on every tap instead of once per launch"
+  "notes": "Pick mode now shows a live swatch and hex under your finger, with a check to apply it and a cross to cancel"
 }
