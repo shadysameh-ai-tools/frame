@@ -1,6 +1,6 @@
 {
-  "code": 53,
-  "name": "0.9.33",
+  "code": 54,
+  "name": "0.9.34",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "One stroke Position control instead of two, the duplicated Opacity and W/H row removed from the multi-select panel, and the colour picker now collapses the panel so the canvas is visible while you pick"
+  "notes": "The eyedropper is the app's own now: it collapses the panel and takes the colour from one tap on the canvas, on every tap instead of once per launch"
 }
