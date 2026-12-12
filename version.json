@@ -2,5 +2,5 @@
   "code": 53,
   "name": "0.9.33",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "One stroke Position control instead of two, and the duplicated Opacity and W/H row removed from the multi-select panel"
+  "notes": "One stroke Position control instead of two, the duplicated Opacity and W/H row removed from the multi-select panel, and the colour picker now collapses the panel so the canvas is visible while you pick"
 }
