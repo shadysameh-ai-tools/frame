@@ -1,6 +1,6 @@
 {
-  "code": 55,
-  "name": "0.9.35",
+  "code": 56,
+  "name": "0.9.36",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Pick mode now shows a live swatch and hex under your finger, with a check to apply it and a cross to cancel"
+  "notes": "Quick actions order by what you select and keep recent commands; the zoom chip has presets and a pixel grid; guides, outlines view and find and replace in text"
 }
