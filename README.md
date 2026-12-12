@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.35 | Pick mode has a live indicator: a swatch bubble above the finger with the colour under it and its hex, drawn over the canvas so the sampled pixel is always the artwork; a check applies that colour and a cross cancels without changing it, and the selection outline is hidden while picking |
 | 0.9.34 | The eyedropper is the app's own: it collapses the panel and takes the colour from one tap on the canvas, on every tap instead of once per app launch; the button reads Cancel while picking and a second tap puts everything back without changing the colour |
 | 0.9.33 | One stroke Position control instead of two, hidden for lines and arrows where it means nothing; the duplicated Opacity and W/H row removed from the multi-select panel; opening the eyedropper or the system colour dialog collapses the properties sheet and shrinks the colour panel so the canvas is visible, and the panel comes back on the picked colour while a cancelled pick leaves the colour alone |
 | 0.9.32 | Text alignment now reaches the SVG export and the thumbnail; per-corner radii behind an Individual corners toggle; a Blend picker with the full set of blend modes; a Selection colours list that edits a colour everywhere in the selection; Use as mask and Release mask, honoured in the canvas, thumbnails and export; multi-select gains Distribute H, Distribute V, Tidy up and a shared block for fill, opacity, width and height |
