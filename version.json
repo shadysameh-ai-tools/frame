@@ -1,6 +1,6 @@
 {
-  "code": 52,
-  "name": "0.9.32",
+  "code": 53,
+  "name": "0.9.33",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Text alignment in export and thumbnails, per-corner radii, blend modes, selection colours, masks, and distribute/tidy up plus shared fill, opacity and size for a multi-selection"
+  "notes": "One stroke Position control instead of two, and the duplicated Opacity and W/H row removed from the multi-select panel"
 }
