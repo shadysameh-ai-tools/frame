@@ -1,6 +1,6 @@
 {
-  "code": 56,
-  "name": "0.9.36",
+  "code": 58,
+  "name": "0.9.38",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Quick actions order by what you select and keep recent commands; the zoom chip has presets and a pixel grid; guides, outlines view and find and replace in text"
+  "notes": "Find and replace moved into its own sheet with a match counter, and the Layers panel is back to searching names only"
 }
