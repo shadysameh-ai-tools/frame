@@ -1,6 +1,6 @@
 {
-  "code": 59,
-  "name": "0.9.39",
+  "code": 60,
+  "name": "0.9.40",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Layers now behave like a tree: a layer inside a frame stays inside it, drag a layer onto a frame row to nest it, and new frames clip what sticks out"
+  "notes": "Frames and shapes can take an image as their fill (cover or fit), polygons have a Sides count from 3 to 24, and four new fonts ship in the app: Cairo, Space Grotesk, Playfair Display and Bebas Neue"
 }
