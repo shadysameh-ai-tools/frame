@@ -27,6 +27,8 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.38 | Find and replace has its own sheet, opened from View or quick actions, holding Find, Replace with, a live match counter, Replace and Replace all; the empty-Find guard only fires on a Replace tap and puts the cursor in Find; the Layers panel is back to searching layer names only with its counter and header unchanged |
+| 0.9.37 | Interim build: the replace guard no longer dead-ends when Find is empty and the quick action opens the panel; superseded the same day by 0.9.38, which moves Find and replace into its own sheet |
 | 0.9.36 | Quick actions order themselves by what is selected and keep a Recent group of the commands used last; the zoom chip opens presets (fit, selection, 25/50/100/200 percent) with a pixel grid toggle; the object menu resets a cover back to the automatic thumbnail; guides drop out of the ruler or by a typed position, are stored per page, snap while dragging and hide from View; Outlines view draws every layer as a thin stroke; the layers panel finds and replaces text inside text layers |
 | 0.9.35 | Pick mode has a live indicator: a swatch bubble above the finger with the colour under it and its hex, drawn over the canvas so the sampled pixel is always the artwork; a check applies that colour and a cross cancels without changing it, and the selection outline is hidden while picking |
 | 0.9.34 | The eyedropper is the app's own: it collapses the panel and takes the colour from one tap on the canvas, on every tap instead of once per app launch; the button reads Cancel while picking and a second tap puts everything back without changing the colour |
