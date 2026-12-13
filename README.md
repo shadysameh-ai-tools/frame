@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.40 | Frames and shapes can take an image as their fill (cover or fit) from the Style tab, polygons have a Sides count from 3 to 24, and four new fonts are bundled: Cairo (which covers Arabic), Space Grotesk, Playfair Display and Bebas Neue. |
 | 0.9.39 | A real layer tree: a layer inside a frame paints inside that frame's slot, so it can never appear above a frame that sits above its frame in the panel, and older projects store their parents once on open; drag a layer onto a frame row in the layers panel to nest it, with the frame row highlighted while you hover and dragging back out still taking it out; new frames clip their children by default (the Clip content toggle still turns it off, older frames keep what they had) and clipping now holds in the thumbnail and the SVG export |
 | 0.9.38 | Find and replace has its own sheet, opened from View or quick actions, holding Find, Replace with, a live match counter, Replace and Replace all; the empty-Find guard only fires on a Replace tap and puts the cursor in Find; the Layers panel is back to searching layer names only with its counter and header unchanged |
 | 0.9.37 | Interim build: the replace guard no longer dead-ends when Find is empty and the quick action opens the panel; superseded the same day by 0.9.38, which moves Find and replace into its own sheet |
