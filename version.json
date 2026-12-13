@@ -1,6 +1,6 @@
 {
-  "code": 58,
-  "name": "0.9.38",
+  "code": 59,
+  "name": "0.9.39",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Find and replace moved into its own sheet with a match counter, and the Layers panel is back to searching names only"
+  "notes": "Layers now behave like a tree: a layer inside a frame stays inside it, drag a layer onto a frame row to nest it, and new frames clip what sticks out"
 }
