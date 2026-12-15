@@ -1,6 +1,6 @@
 {
-  "code": 60,
-  "name": "0.9.40",
+  "code": 61,
+  "name": "0.9.41",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Frames and shapes can take an image as their fill (cover or fit), polygons have a Sides count from 3 to 24, and four new fonts ship in the app: Cairo, Space Grotesk, Playfair Display and Bebas Neue"
+  "notes": "Component instances show the component's layers and follow every change to it, variants can be switched on an instance, and text, show/hide and instance-swap properties can be set per instance"
 }
