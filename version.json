@@ -1,6 +1,6 @@
 {
-  "code": 61,
-  "name": "0.9.41",
+  "code": 62,
+  "name": "0.9.42",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Component instances show the component's layers and follow every change to it, variants can be switched on an instance, and text, show/hide and instance-swap properties can be set per instance"
+  "notes": "Selection colour follows Figma: a plain object gets a green selection, components and instances keep the purple, in the outline, the handles, the name label, the Layers list and the panel"
 }
