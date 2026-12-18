@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.43 | Fit to content, arithmetic in the W and H fields, ungroup a frame, the + on a frame's edge that duplicates it and nudges the others, bold top-level frames in Layers, and the canvas frame name now follows the selection colour. |
 | 0.9.42 | Selection colour follows Figma: green for a plain object, purple kept for components, instances and their layers, across the outline, handles, name label, Layers list and panel. |
 | 0.9.41 | Component instances now show the component's layers and follow every change to it; switch a variant on an instance; set text, show/hide and instance-swap properties per instance. |
 | 0.9.40 | Frames and shapes can take an image as their fill (cover or fit) from the Style tab, polygons have a Sides count from 3 to 24, and four new fonts are bundled: Cairo (which covers Arabic), Space Grotesk, Playfair Display and Bebas Neue. |
