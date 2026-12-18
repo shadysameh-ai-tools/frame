@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.46 | The pencil: smoothed strokes, the tool stays armed after a stroke, round/flat/square ends, solid/dashed/dotted lines, a stroke colour that shows on a dark background, and line width 0.5 to 100. |
 | 0.9.45 | Only a frame on the canvas draws its name; a frame inside another frame shows no label at any depth. |
 | 0.9.44 | The + on a frame duplicates cleanly: the original keeps its layers, the copy's layers stay inside it, and a nested frame duplicates inside its parent. |
 | 0.9.43 | Fit to content, arithmetic in the W and H fields, ungroup a frame, the + on a frame's edge that duplicates it and nudges the others, bold top-level frames in Layers, and the canvas frame name now follows the selection colour. |
