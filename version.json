@@ -1,6 +1,6 @@
 {
-  "code": 66,
-  "name": "0.9.46",
+  "code": 67,
+  "name": "0.9.47",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The pencil: smoothed strokes, the tool stays armed after a stroke, round/flat/square ends, solid/dashed/dotted lines, a stroke colour that shows on dark, and line width from 0.5 to 100"
+  "notes": "Edit a sketch's points: tap a point, drag it, add one, delete one. Ends and Line in the Style tab now sit under their own captions"
 }
