@@ -1,6 +1,6 @@
 {
-  "code": 72,
-  "name": "0.9.52",
+  "code": 73,
+  "name": "0.9.53",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Shape tools: polygon, star points/ratio/round, ellipse arcs, dash length and gap, two-ended arrows, point editing for polygons and stars, a size badge while dragging, and dropdown value lists in the panel"
+  "notes": "Corner grips that drag to set a corner radius, and a draggable point bar and pen Done that remember where you left them"
 }
