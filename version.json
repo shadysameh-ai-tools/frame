@@ -1,6 +1,6 @@
 {
-  "code": 81,
-  "name": "0.9.61",
+  "code": 82,
+  "name": "0.9.62",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Group to frame and back, a frame shows its overflowing children, group rows move from Layers, a second tap on a row enters it, and frame-only rows are hidden for a group"
+  "notes": "The + handle sits on all four sides of a selected frame and copies the frame to that side"
 }
