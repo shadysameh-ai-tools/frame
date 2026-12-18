@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.62 | The + handle sits on all four sides of a selected frame. |
 | 0.9.61 | Group to frame and back, a frame shows its overflowing children, group rows drag from Layers, a second tap on a row enters it, and frame-only rows hide for a group. |
 | 0.9.60 | The Radius and Count grips read a vertical drag again: up increases, down decreases, radius floors at 0 and count at 3. |
 | 0.9.59 | Individual corners, one field per corner, on a polygon, a star and a triangle. |
