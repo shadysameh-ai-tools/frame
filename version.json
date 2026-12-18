@@ -1,6 +1,6 @@
 {
-  "code": 74,
-  "name": "0.9.54",
+  "code": 75,
+  "name": "0.9.55",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Corner grips on polygons, stars and triangles too, one Sides field, and the Shape section below the corner controls"
+  "notes": "Polygon and star: two grips with live badges, one for Radius and one for Count"
 }
