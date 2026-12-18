@@ -1,6 +1,6 @@
 {
-  "code": 65,
-  "name": "0.9.45",
+  "code": 66,
+  "name": "0.9.46",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Only a frame on the canvas draws its name: a frame inside another frame shows no label at any depth"
+  "notes": "The pencil: smoothed strokes, the tool stays armed after a stroke, round/flat/square ends, solid/dashed/dotted lines, a stroke colour that shows on dark, and line width from 0.5 to 100"
 }
