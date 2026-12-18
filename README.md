@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.49 | Curves with the pen: press and drag while placing a point to pull out a handle; point editing now works on pen paths, with draggable curve handles. |
 | 0.9.48 | The point-editing bar fits its buttons at any width, so nothing is clipped; otherwise the same as 0.9.47. |
 | 0.9.47 | Edit a sketch's points: tap a point, drag it, add one, delete one. The Style tab's Ends and Line controls now sit under their own captions. |
 | 0.9.46 | The pencil: smoothed strokes, the tool stays armed after a stroke, round/flat/square ends, solid/dashed/dotted lines, a stroke colour that shows on a dark background, and line width 0.5 to 100. |
