@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.58 | The Radius grip works on a polygon and a triangle: any drag direction, and the rounding is drawn instead of only stored. |
 | 0.9.57 | No corner grips on a frame; its corner radius fields stay in the panel. |
 | 0.9.56 | The width x height badge follows a resize as well as a drag-out, on a frame and on any selected shape. |
 | 0.9.55 | Polygon and star use two grips like Figma, Radius on top and Count on the right, each with a live badge while dragging. |
