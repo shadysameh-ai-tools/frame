@@ -1,6 +1,6 @@
 {
-  "code": 62,
-  "name": "0.9.42",
+  "code": 63,
+  "name": "0.9.43",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Selection colour follows Figma: a plain object gets a green selection, components and instances keep the purple, in the outline, the handles, the name label, the Layers list and the panel"
+  "notes": "Fit to content, arithmetic in the W and H fields, ungroup a frame, a + on the frame's edge that duplicates it and moves the others over, bold top-level frames in Layers, and the canvas frame name now follows the selection colour"
 }
