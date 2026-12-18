@@ -1,6 +1,6 @@
 {
-  "code": 78,
-  "name": "0.9.58",
+  "code": 79,
+  "name": "0.9.59",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The Radius grip works on a polygon and a triangle: any drag direction, and the rounding is now drawn"
+  "notes": "Individual corners, one per corner, on a polygon, a star and a triangle; the Radius grip still sets them all"
 }
