@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.53 | Corner grips you can drag to round a corner, and a draggable point bar and pen Done that remember their place. |
 | 0.9.52 | Shape tools: polygon with a side count, star points/ratio/round, ellipse arcs, numeric dash length and gap, two-ended arrows, point editing for polygons and stars, a size badge while dragging a shape out, and value lists that open as dropdowns. |
 | 0.9.51 | Picking a point no longer flattens a curve, and dragging a point carries its handles with it. |
 | 0.9.50 | The pen's Done control moved to the top right of the canvas so it never covers the sheet or the layer name. |
