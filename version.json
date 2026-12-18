@@ -1,6 +1,6 @@
 {
-  "code": 80,
-  "name": "0.9.60",
+  "code": 81,
+  "name": "0.9.61",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Radius and Count grips read a vertical drag: up increases, down decreases, radius stops at 0 and count at 3"
+  "notes": "Group to frame and back, a frame shows its overflowing children, group rows move from Layers, a second tap on a row enters it, and frame-only rows are hidden for a group"
 }
