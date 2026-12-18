@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.50 | The pen's Done control moved to the top right of the canvas so it never covers the sheet or the layer name. |
 | 0.9.49 | Curves with the pen: press and drag while placing a point to pull out a handle; point editing now works on pen paths, with draggable curve handles. |
 | 0.9.48 | The point-editing bar fits its buttons at any width, so nothing is clipped; otherwise the same as 0.9.47. |
 | 0.9.47 | Edit a sketch's points: tap a point, drag it, add one, delete one. The Style tab's Ends and Line controls now sit under their own captions. |
