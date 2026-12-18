@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.55 | Polygon and star use two grips like Figma, Radius on top and Count on the right, each with a live badge while dragging. |
 | 0.9.54 | Corner grips on polygons, stars and triangles too, a single Sides field, and the Shape section moved below the corner controls. |
 | 0.9.53 | Corner grips you can drag to round a corner, and a draggable point bar and pen Done that remember their place. |
 | 0.9.52 | Shape tools: polygon with a side count, star points/ratio/round, ellipse arcs, numeric dash length and gap, two-ended arrows, point editing for polygons and stars, a size badge while dragging a shape out, and value lists that open as dropdowns. |
