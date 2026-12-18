@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.56 | The width x height badge follows a resize as well as a drag-out, on a frame and on any selected shape. |
 | 0.9.55 | Polygon and star use two grips like Figma, Radius on top and Count on the right, each with a live badge while dragging. |
 | 0.9.54 | Corner grips on polygons, stars and triangles too, a single Sides field, and the Shape section moved below the corner controls. |
 | 0.9.53 | Corner grips you can drag to round a corner, and a draggable point bar and pen Done that remember their place. |
