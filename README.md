@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.52 | Shape tools: polygon with a side count, star points/ratio/round, ellipse arcs, numeric dash length and gap, two-ended arrows, point editing for polygons and stars, a size badge while dragging a shape out, and value lists that open as dropdowns. |
 | 0.9.51 | Picking a point no longer flattens a curve, and dragging a point carries its handles with it. |
 | 0.9.50 | The pen's Done control moved to the top right of the canvas so it never covers the sheet or the layer name. |
 | 0.9.49 | Curves with the pen: press and drag while placing a point to pull out a handle; point editing now works on pen paths, with draggable curve handles. |
