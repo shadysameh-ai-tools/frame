@@ -1,6 +1,6 @@
 {
-  "code": 64,
-  "name": "0.9.44",
+  "code": 65,
+  "name": "0.9.45",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The + on a frame now duplicates it cleanly: the original keeps its layers, the copy's layers stay inside it, and a nested frame duplicates inside its parent"
+  "notes": "Only a frame on the canvas draws its name: a frame inside another frame shows no label at any depth"
 }
