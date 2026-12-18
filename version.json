@@ -1,6 +1,6 @@
 {
-  "code": 71,
-  "name": "0.9.51",
+  "code": 72,
+  "name": "0.9.52",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Picking a point no longer flattens a curve; dragging a point carries its handles with it"
+  "notes": "Shape tools: polygon, star points/ratio/round, ellipse arcs, dash length and gap, two-ended arrows, point editing for polygons and stars, a size badge while dragging, and dropdown value lists in the panel"
 }
