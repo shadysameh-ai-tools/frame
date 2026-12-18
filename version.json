@@ -1,6 +1,6 @@
 {
-  "code": 73,
-  "name": "0.9.53",
+  "code": 74,
+  "name": "0.9.54",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Corner grips that drag to set a corner radius, and a draggable point bar and pen Done that remember where you left them"
+  "notes": "Corner grips on polygons, stars and triangles too, one Sides field, and the Shape section below the corner controls"
 }
