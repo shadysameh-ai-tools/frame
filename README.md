@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.60 | The Radius and Count grips read a vertical drag again: up increases, down decreases, radius floors at 0 and count at 3. |
 | 0.9.59 | Individual corners, one field per corner, on a polygon, a star and a triangle. |
 | 0.9.58 | The Radius grip works on a polygon and a triangle: any drag direction, and the rounding is drawn instead of only stored. |
 | 0.9.57 | No corner grips on a frame; its corner radius fields stay in the panel. |
