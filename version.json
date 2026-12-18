@@ -1,6 +1,6 @@
 {
-  "code": 79,
-  "name": "0.9.59",
+  "code": 80,
+  "name": "0.9.60",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Individual corners, one per corner, on a polygon, a star and a triangle; the Radius grip still sets them all"
+  "notes": "Radius and Count grips read a vertical drag: up increases, down decreases, radius stops at 0 and count at 3"
 }
