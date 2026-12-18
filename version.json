@@ -1,6 +1,6 @@
 {
-  "code": 68,
-  "name": "0.9.48",
+  "code": 69,
+  "name": "0.9.49",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The point-editing bar fits its buttons at any width; edit a sketch's points and the Style tab's Ends and Line captions"
+  "notes": "Curves with the pen (press and drag for a handle) and point editing on any path, with draggable curve handles"
 }
