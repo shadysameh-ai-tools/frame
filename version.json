@@ -1,6 +1,6 @@
 {
-  "code": 70,
-  "name": "0.9.50",
+  "code": 71,
+  "name": "0.9.51",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The pen's Done control sits at the top right of the canvas, clear of the sheet and the layer name"
+  "notes": "Picking a point no longer flattens a curve; dragging a point carries its handles with it"
 }
