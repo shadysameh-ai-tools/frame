@@ -1,6 +1,6 @@
 {
-  "code": 69,
-  "name": "0.9.49",
+  "code": 70,
+  "name": "0.9.50",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Curves with the pen (press and drag for a handle) and point editing on any path, with draggable curve handles"
+  "notes": "The pen's Done control sits at the top right of the canvas, clear of the sheet and the layer name"
 }
