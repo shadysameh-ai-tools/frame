@@ -1,6 +1,6 @@
 {
-  "code": 82,
-  "name": "0.9.62",
+  "code": 83,
+  "name": "0.9.63",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The + handle sits on all four sides of a selected frame and copies the frame to that side"
+  "notes": "The + belongs to the Frame tool: it shows only while the tool is active over a frame, on all four sides"
 }
