@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.64 | Published as com.shadystudio.frame under Shady Studio. Install by hand once; the old package cannot update into it. |
 | 0.9.63 | The + belongs to the Frame tool: it shows only while the tool is active over a frame, on all four sides. |
 | 0.9.62 | The + handle sits on all four sides of a selected frame. |
 | 0.9.61 | Group to frame and back, a frame shows its overflowing children, group rows drag from Layers, a second tap on a row enters it, and frame-only rows hide for a group. |
