@@ -27,6 +27,7 @@ Settings also has **Check for updates**: it ignores the card's Later button, and
 
 | Version | What changed |
 | --- | --- |
+| 0.9.65 | Fixes the app closing on open after the package change. |
 | 0.9.64 | Published as com.shadystudio.frame under Shady Studio. Install by hand once; the old package cannot update into it. |
 | 0.9.63 | The + belongs to the Frame tool: it shows only while the tool is active over a frame, on all four sides. |
 | 0.9.62 | The + handle sits on all four sides of a selected frame. |
