@@ -1,6 +1,6 @@
 {
-  "code": 84,
-  "name": "0.9.64",
+  "code": 85,
+  "name": "0.9.65",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "Published under the Shady Studio package com.shadystudio.frame; install this one by hand once, the old app cannot update into it"
+  "notes": "Fixes the app closing on open: the launch screen now lives in the same package as the app"
 }
