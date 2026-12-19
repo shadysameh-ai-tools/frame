@@ -1,6 +1,6 @@
 {
-  "code": 83,
-  "name": "0.9.63",
+  "code": 84,
+  "name": "0.9.64",
   "url": "https://github.com/shadysameh-ai-tools/frame/releases/latest/download/Frame.apk",
-  "notes": "The + belongs to the Frame tool: it shows only while the tool is active over a frame, on all four sides"
+  "notes": "Published under the Shady Studio package com.shadystudio.frame; install this one by hand once, the old app cannot update into it"
 }
